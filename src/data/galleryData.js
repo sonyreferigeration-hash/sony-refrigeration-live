@@ -1,0 +1,66 @@
+/**
+ * Preserved Workshop & Field Work Gallery Items
+ * Retains all 6 original SVG operational diagrams from public/images/workshop-*.svg
+ */
+export const GALLERY_ITEMS = [
+  {
+    id: 'ws-1',
+    category: 'ac',
+    image: '/images/workshop-1.svg',
+    alt: 'AC Pressure Testing and Gas Charging Padrauna',
+    titleEn: 'AC Gas Charging & Pressure Test',
+    titleHi: 'एसी गैस चार्जिंग एवं प्रेशर टेस्ट',
+    descEn: 'Precision nitrogen leak test and R32 / R410a gas charging at Padrauna workshop.',
+    descHi: 'पडरौना वर्कशॉप में सटीक नाइट्रोजन लीक टेस्ट और R32 / R410a गैस चार्जिंग।',
+  },
+  {
+    id: 'ws-2',
+    category: 'ac',
+    image: '/images/workshop-2.svg',
+    alt: 'Silver Copper Brazing Station',
+    titleEn: 'Copper Pipe Brazing & Coil Repair',
+    titleHi: 'कॉपर पाइप ब्रेजिंग व कॉइल रिपेयर',
+    descEn: 'High-grade silver brazing for hermetic sealing of condenser and cooling tubes.',
+    descHi: 'कंडेनसर और कूलिंग ट्यूब की मजबूत सीलिंग के लिए हाई-ग्रेड सिल्वर ब्रेजिंग।',
+  },
+  {
+    id: 'ws-3',
+    category: 'fridge',
+    image: '/images/workshop-3.svg',
+    alt: 'Inverter PCB Diagnostics Workbench',
+    titleEn: 'Inverter PCB Circuit Bench',
+    titleHi: 'इन्वर्टर पीसीबी सर्किट बेंच',
+    descEn: 'Microcontroller and power stage testing for smart inverter refrigerators and ACs.',
+    descHi: 'स्मार्ट इन्वर्टर फ्रिज और एसी के लिए माइक्रोकंट्रोलर व पावर स्टेज टेस्टिंग।',
+  },
+  {
+    id: 'ws-4',
+    category: 'fridge',
+    image: '/images/workshop-4.svg',
+    alt: 'Commercial Deep Freezer Overhaul',
+    titleEn: 'Deep Freezer Overhaul',
+    titleHi: 'डीप फ्रीजर ओवरहॉल',
+    descEn: 'Evaporator coil restoration and compressor tuning for commercial cold storage.',
+    descHi: 'कमर्शियल कोल्ड स्टोरेज के लिए इवैपोरेटर कॉइल रिस्टोरेशन और कंप्रेसर ट्यूनिंग।',
+  },
+  {
+    id: 'ws-5',
+    category: 'spares',
+    image: '/images/workshop-5.svg',
+    alt: 'Genuine Refrigerant & Spares Inventory',
+    titleEn: 'Genuine Spare Parts Inventory',
+    titleHi: 'असली स्पेयर पार्ट्स भंडार',
+    descEn: 'Original compressors, copper rolls, fan motors, run capacitors and refrigerants.',
+    descHi: 'ओरिजिनल कंप्रेसर, कॉपर रोल, फैन मोटर, रन कैपेसिटर और शुद्ध रेफ्रिजरेंट।',
+  },
+  {
+    id: 'ws-6',
+    category: 'fridge',
+    image: '/images/workshop-6.svg',
+    alt: 'Washing Machine Drum & Motor Assembly',
+    titleEn: 'Washing Machine Drum & Bearing',
+    titleHi: 'वाशिंग मशीन ड्रम एवं बेयरिंग',
+    descEn: 'Precision bearing replacement and drive motor fitting for front & top load washers.',
+    descHi: 'फ्रंट व टॉप लोड वाशर के लिए सटीक बेयरिंग बदलाव और ड्राइव मोटर फिटिंग।',
+  },
+];
